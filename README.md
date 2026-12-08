@@ -301,22 +301,5 @@ sudo systemctl start nginx
 
 ---
 
-## Portfolio Relevance
 
-This project shows skills hiring managers look for in **entry-level NOC / Linux Support / Junior SysAdmin** candidates:
-
-- Reading system metrics from standard Linux interfaces (`/proc`, disk usage, uptime)
-- Using **systemd**/`systemctl` for service state
-- **Threshold-based** operational alerting (OK / WARN / CRIT)
-- **Logging** with timestamps for audit and trend review
-- Safe **secret handling** (environment variables, `.gitignore`)
-- **Automation readiness** (cron example, exit codes, wrapper script)
-- Clear **operator-facing output** for tickets and handoffs
-
-In an interview, you can walk through: how CPU % is calculated, why inactive `nginx` is CRITICAL, how you would tune thresholds per server role, and how you would extend the project (email alerts, multiple mount points) without over-engineering day one.
-
----
-
-## License
-
-MIT — use freely for learning and portfolio purposes.
+.
