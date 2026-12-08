@@ -2,7 +2,6 @@
 
 A small, entry-level monitoring script for Linux servers. It checks CPU, memory, disk, uptime, and systemd services, writes structured logs, prints clear terminal output, and optionally sends alerts to Discord via a webhook URL stored in environment variables only.
 
-Designed as a portfolio piece for **NOC**, **Linux Support**, and **Junior System Administrator** roles—demonstrating shell/Python basics, threshold-based alerting, logging, and safe handling of secrets.
 
 ---
 
