@@ -1,0 +1,24 @@
+# Environment and secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+
+# Logs (keep directory placeholder)
+logs/*
+!logs/.gitkeep
+
+# Local config (copy from example)
+config.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
